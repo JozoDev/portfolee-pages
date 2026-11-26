@@ -1,0 +1,29 @@
+# John Lee Lorenzo - Portfolee
+
+> Public portfolio of an Software Engineer · Automation & Integration Engineer. Case studies separate personal contribution, verification, recorded results and limits. Portfolee is his professional brand.
+
+## Profile
+
+- [Portfolio](https://portfolee.me/index.md): Overview and selected work.
+- [About](https://portfolee.me/about/index.md): Background and positioning.
+- [CV PDF](https://portfolee.me/cv/john-lee-lorenzo-cv.pdf): Directly viewable and downloadable approved CV.
+
+## Case studies
+
+- [CRM & outreach](https://portfolee.me/work/crm/index.md): Configuration verified; no live contacts enrolled.
+- [Meeting to tasks](https://portfolee.me/work/notes/index.md): Controlled tests; ambiguous meetings are held for review.
+- [People operations](https://portfolee.me/work/people/index.md): Document workflow verified; full template visual review remained open.
+- [Client reporting](https://portfolee.me/work/reports/index.md): Current rerun uses mocked provider responses; no live calls or production edits.
+- [ERP Vault](https://portfolee.me/work/erp/index.md): Fictional local records; production release gates remain open.
+
+## Contact and policies
+
+- [Contact](https://portfolee.me/contact/index.md): Email, LinkedIn and optional Calendly link.
+- [Terms](https://portfolee.me/terms/index.md): Content use and demonstration limits.
+- [Privacy](https://portfolee.me/privacy/index.md): Public tools and external services.
+- [Agent access](https://portfolee.me/agents/index.md): Read-only tools, resources and protocol details.
+
+## Optional
+
+- [LinkedIn recommendations](https://www.linkedin.com/in/johnleelorenzo04/details/recommendations/): Original recommendations; sign-in may be required.
+- [Workflow demo](https://portfolee.me/#workflow-builder): Browser-local sample-data simulation, not production evidence.
